@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PR4</string>
+    <string name="hello">Поздороваться</string>
+    <string name="clickCounter">Нажатия</string>
+    <string name="hello_friend">Hello, friend!</string>
+    <string name="clicked_times">Я нажал на кнопку %1$d раз</string>
+    <string name="image_clicked_times">Я нажал на картинку %1$d раз</string>
+</resources>
